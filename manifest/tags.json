@@ -21,6 +21,10 @@
     "v0.3.0": {
       "object": "b5cf313b6f8ab8ac56480d66f47ebbcd4a26b19c",
       "peeled": "72eb3fdc739991a1286b7f1251de908e9744bb2a"
+    },
+    "v0.4.0": {
+      "object": "1bfcd6603025ec744aefcaa75e7ef824ea7f084d",
+      "peeled": null
     }
   }
 }
